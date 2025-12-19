@@ -1,1 +1,19 @@
 # prime-or-not
+
+number = int(input("Enter any number: "))
+
+if number > 1:
+    for i in range(2, number):
+        if (number % i) == 0:
+            print(number, "is not a prime number")
+            break
+    else:
+        print(number, "is a prime number")
+
+OUTPUT
+
+Enter any number: 15
+15 is not a prime number
+
+Enter any number: 13
+13 is a prime number
